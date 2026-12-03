@@ -1,5 +1,8 @@
 # livegym
 
+[![PyPI version](https://img.shields.io/pypi/v/livegym.svg)](https://pypi.org/project/livegym/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
 Run Gymnasium environments without pausing simulation time while an agent thinks.
 
 `livegym` separates the environment runtime from the agent program. The runtime owns `env.step()`, the simulation clock, and per-agent action queues; the agent connects over ZeroMQ and interacts through a small `RobotTerminal` API.
