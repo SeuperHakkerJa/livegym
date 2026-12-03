@@ -72,5 +72,5 @@ Rewards and `info` are logged by the runtime and never sent to programs.
 ## Install
 
 ```bash
-pip install -e .
+pip install livegym
 ```
