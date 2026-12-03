@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "livegym"
+version = "0.1.0"
+description = "Wrap any Gym env so the world doesn't wait for your agent."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+dependencies = ["numpy", "gymnasium>=1.0", "pyzmq", "msgpack", "psutil"]
+
+[project.optional-dependencies]
+pettingzoo = ["pettingzoo"]
+dev = ["pytest", "pettingzoo"]
+
+[project.scripts]
+livegym = "livegym.cli:main"
+
+[tool.setuptools]
+packages = ["livegym"]
+
+[tool.setuptools.package-data]
+livegym = ["harbor_template/**/*"]
