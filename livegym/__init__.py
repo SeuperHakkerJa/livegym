@@ -12,7 +12,7 @@ Program side:
 """
 
 PROTOCOL_VERSION = 1
-__version__ = "0.1.0"
+__version__ = "0.1.1"
 
 from .clocks import Charged, Measured, Paused, TokenRate, Wall, parse_clock  # noqa: E402
 from .runtime import Comms, LiveEnv, Result, score, wrap  # noqa: E402
